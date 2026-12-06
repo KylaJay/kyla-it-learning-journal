@@ -43,16 +43,17 @@
                 Fill out the form below.
             </p>
 
-            <form class="contact-form" action="#" method="get">
+            <form class="contact-form" action="https://formspree.io/f/xaejyjyj" method="post">
 
                 <div class="form-group">
                     <label for="full-name">Full Name:</label>
-                    <input type="text" id="full-name" name="full_name" required>
+                    <input type="text" id="full-name" name="full_name" autocomplete="name" required>
                 </div>
 
                 <div class="form-group">
                     <label for="email">Email Address:</label>
-                    <input type="email" id="email" name="email" aria-describedby="email-hint" required>
+                    <input type="email" id="email" name="email" autocomplete="email" aria-describedby="email-hint"
+                        required>
 
                     <p id="email-hint" class="hint">
                         Enter a valid email address so I can reply.
@@ -61,7 +62,7 @@
 
                 <div class="form-group">
                     <label for="phone">Phone Number:</label>
-                    <input type="tel" id="phone" name="phone" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}"
+                    <input type="tel" id="phone" name="phone" autocomplete="tel" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}"
                         title="Use the format 904-555-1234" aria-describedby="phone-hint">
 
                     <p id="phone-hint" class="hint">
@@ -102,8 +103,8 @@
                 <button type="submit">Send Message</button>
 
                 <p class="hint">
-                    This form is a preview. Messages are not
-                    being sent yet.
+                    Your message will be submitted securely through Formspree.
+                    A confirmation page will appear after a successful submission.
                 </p>
 
             </form>
